@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Husnara Khan — Executive Portfolio | VP Silicon Design Engineering</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0B1930;
+  --navy2:#0d2040;
+  --green:#76B900;
+  --green2:#5a8f00;
+  --warm-white:#F5F7FA;
+  --charcoal:#0D1B2A;
+  --text-muted:#5a7a96;
+  --border:#d0dde8;
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--warm-white);color:var(--charcoal);line-height:1.6;overflow-x:hidden}
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:var(--warm-white)}
+::-webkit-scrollbar-thumb{background:var(--green);border-radius:2px}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:0 2.5rem;height:64px;display:flex;align-items:center;justify-content:space-between;background:rgba(11,25,48,0.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(118,185,0,0.15)}
+.nav-name{font-family:'Playfair Display',serif;color:#fff;font-size:1rem}
+.nav-name span{color:var(--green)}
+.nav-links{display:flex;gap:1.8rem;align-items:center}
+.nav-links a{font-size:12px;color:rgba(255,255,255,0.5);text-decoration:none;letter-spacing:1.2px;text-transform:uppercase;transition:color 0.2s}
+.nav-links a:hover{color:var(--green)}
+.nav-cta{background:var(--green)!important;color:#fff!important;padding:8px 20px;border-radius:6px;font-weight:600!important}
+.hero{min-height:100vh;background:linear-gradient(135deg,#0B1930 0%,#0d2040 60%,#0f2d5a 100%);position:relative;display:flex;align-items:center;overflow:hidden;padding:6rem 2.5rem 4rem}
+.hero::before{content:'';position:absolute;top:-60px;right:-60px;width:260px;height:260px;border-radius:50%;border:1px solid rgba(255,255,255,0.06)}
+.hero::after{content:'';position:absolute;bottom:-80px;left:40%;width:320px;height:320px;border-radius:50%;border:1px solid rgba(255,255,255,0.04)}
+.hero-content{max-width:1060px;margin:0 auto;width:100%;position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.avatar-wrap{position:relative}
+.avatar{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid rgba(118,185,0,0.4);display:block}
+.avatar-ring{position:absolute;inset:-8px;border-radius:50%;border:1px solid rgba(118,185,0,0.15)}
+.avail-dot{position:absolute;bottom:8px;right:8px;width:14px;height:14px;border-radius:50%;background:#4caf50;border:2px solid #0B1930}
+.hero-visual{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;width:100%}
+.hero-stat{background:rgba(255,255,255,0.04);border:1px solid rgba(118,185,0,0.15);border-radius:10px;padding:1rem;text-align:center}
+.hero-stat-num{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;color:var(--green);line-height:1}
+.hero-stat-label{font-size:10px;color:rgba(255,255,255,0.4);text-transform:uppercase;letter-spacing:1px;margin-top:4px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(118,185,0,0.1);border:1px solid rgba(118,185,0,0.25);border-radius:30px;padding:6px 16px;font-size:11px;color:var(--green);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:1.5rem}
+.badge-dot{width:6px;height:6px;border-radius:50%;background:var(--green)}
+.hero-name{font-family:'Playfair Display',serif;font-size:3rem;font-weight:700;color:#fff;line-height:1.05;margin-bottom:0.5rem}
+.hero-title{font-size:1rem;color:rgba(255,255,255,0.6);font-weight:300;margin-bottom:1rem;line-height:1.7}
+.patent-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(118,185,0,0.08);border:1px solid rgba(118,185,0,0.25);border-radius:20px;padding:4px 12px;font-size:11px;color:var(--green);margin-bottom:1.5rem}
+.hero-contact{display:flex;flex-wrap:wrap;gap:0.8rem 2rem;margin-bottom:1.8rem}
+.contact-item{display:flex;align-items:center;gap:7px;font-size:13px;color:rgba(255,255,255,0.5)}
+.contact-dot{width:5px;height:5px;border-radius:50%;background:var(--green);flex-shrink:0}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 26px;border-radius:8px;font-size:13px;font-weight:600;text-decoration:none;transition:all 0.2s;font-family:'DM Sans',sans-serif;cursor:pointer;border:none}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:var(--green2);transform:translateY(-1px)}
+.btn-outline{background:transparent;color:rgba(255,255,255,0.8);border:1px solid rgba(255,255,255,0.2)}
+.btn-outline:hover{background:rgba(255,255,255,0.08)}
+.metrics-strip{background:#fff;border-bottom:1px solid var(--border)}
+.metrics-inner{max-width:1060px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr)}
+.metric{padding:1.5rem 1rem;text-align:center;border-right:1px solid var(--border)}
+.metric:last-child{border-right:none}
+.metric-num{font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--navy);font-weight:700;line-height:1}
+.metric-label{font-size:10px;color:#888;text-transform:uppercase;letter-spacing:0.8px;margin-top:5px;line-height:1.3}
+section{padding:5rem 2.5rem}
+.section-inner{max-width:1060px;margin:0 auto}
+.section-tag{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--green);font-weight:500;margin-bottom:0.6rem}
+.section-title{font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:700;color:var(--charcoal);margin-bottom:1rem;line-height:1.15}
+.section-title.light{color:#fff}
+.divider{width:48px;height:2px;background:var(--green);margin-bottom:2rem}
+.about{background:#fff}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.summary-text{font-size:15px;line-height:1.9;color:var(--text-muted)}
+.expertise{background:var(--warm-white)}
+.expertise-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.exp-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:1.2rem;transition:all 0.3s;text-align:center}
+.exp-card:hover{border-color:var(--green);box-shadow:0 4px 20px rgba(118,185,0,0.1);transform:translateY(-2px)}
+.exp-icon{width:36px;height:36px;background:rgba(118,185,0,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;margin:0 auto 10px}
+.exp-title{font-size:12px;font-weight:500;color:var(--charcoal);line-height:1.4}
+.timeline-section{background:var(--navy)}
+.two-col{display:grid;grid-template-columns:1fr 300px;gap:2rem;align-items:start}
+.timeline{position:relative;padding-left:2rem}
+.timeline::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--green),rgba(118,185,0,0.1))}
+.timeline-item{position:relative;padding-left:2rem;padding-bottom:2.5rem}
+.timeline-item:last-child{padding-bottom:0}
+.timeline-dot{position:absolute;left:-2.45rem;top:4px;width:14px;height:14px;border-radius:50%;background:var(--green);border:2px solid var(--navy)}
+.timeline-date{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);margin-bottom:4px}
+.timeline-role{font-size:15px;font-weight:600;color:#fff;margin-bottom:2px}
+.timeline-co{font-size:13px;color:rgba(255,255,255,0.45);margin-bottom:10px}
+.timeline-bullets{list-style:none;padding:0}
+.timeline-bullets li{font-size:13px;color:rgba(255,255,255,0.55);line-height:1.7;padding:3px 0 3px 16px;position:relative}
+.timeline-bullets li::before{content:'';position:absolute;left:0;top:11px;width:6px;height:1px;background:var(--green)}
+.achieve-tag{display:inline-block;margin-top:8px;font-size:11px;background:rgba(118,185,0,0.15);color:var(--green);padding:3px 10px;border-radius:12px}
+.side-card{background:rgba(255,255,255,0.04);border:1px solid rgba(118,185,0,0.15);border-radius:12px;padding:1.3rem;margin-bottom:1rem}
+.side-title{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:500;margin-bottom:1rem}
+.skill-grid{display:flex;flex-wrap:wrap;gap:6px}
+.skill-tag{font-size:11px;background:rgba(118,185,0,0.1);color:var(--green);padding:4px 11px;border-radius:20px;border:1px solid rgba(118,185,0,0.2)}
+.bar-row{margin-bottom:9px}
+.bar-label-row{font-size:11px;color:rgba(255,255,255,0.45);margin-bottom:4px}
+.bar-track{height:4px;background:rgba(255,255,255,0.08);border-radius:3px;overflow:hidden}
+.bar-fill{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--green),#a8d400)}
+.achievements{background:#fff}
+.achieve-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+.achieve-card{background:var(--warm-white);border:1px solid var(--border);border-radius:12px;padding:1.5rem;text-align:center;border-top:3px solid var(--green)}
+.achieve-num{font-family:'Playfair Display',serif;font-size:2rem;color:var(--navy);font-weight:700;line-height:1;margin-bottom:6px}
+.achieve-label{font-size:12px;color:var(--text-muted);line-height:1.5}
+.impact{background:var(--warm-white)}
+.impact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.impact-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:1.5rem}
+.impact-title{font-size:13px;font-weight:600;color:var(--charcoal);margin-bottom:6px}
+.impact-text{font-size:12px;color:var(--text-muted);line-height:1.6}
+.recognition{background:var(--navy)}
+.rec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.rec-card{background:rgba(255,255,255,0.04);border:1px solid rgba(118,185,0,0.15);border-radius:12px;padding:1.25rem;text-align:center}
+.rec-title{font-size:13px;font-weight:600;color:#fff;margin-bottom:4px}
+.rec-sub{font-size:12px;color:rgba(255,255,255,0.45)}
+.contact-section{background:var(--navy2)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+.contact-info{display:flex;flex-direction:column;gap:1rem}
+.ci{display:flex;align-items:center;gap:14px;padding:1rem 1.2rem;background:rgba(255,255,255,0.04);border-radius:10px;border:1px solid rgba(118,185,0,0.15)}
+.ci-icon{width:36px;height:36px;background:rgba(118,185,0,0.12);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:var(--green);flex-shrink:0}
+.ci-label{font-size:11px;color:rgba(255,255,255,0.35);text-transform:uppercase;letter-spacing:0.8px}
+.ci-val{font-size:13px;font-weight:500;color:#fff}
+.ci-val a{color:var(--green);text-decoration:none}
+.contact-cta{background:rgba(118,185,0,0.06);border:1px solid rgba(118,185,0,0.2);border-radius:16px;padding:2.5rem;text-align:center}
+.contact-cta-title{font-family:'Playfair Display',serif;font-size:1.8rem;color:#fff;margin-bottom:0.8rem}
+.contact-cta-text{font-size:13px;color:rgba(255,255,255,0.5);margin-bottom:1.5rem;line-height:1.7}
+footer{background:var(--navy);color:rgba(255,255,255,0.3);text-align:center;padding:2rem;font-size:12px;border-top:1px solid rgba(118,185,0,0.1)}
+footer span{color:var(--green)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.fade-up{animation:fadeUp 0.7s ease both}
+.fade-up-2{animation:fadeUp 0.7s 0.1s ease both}
+.fade-up-3{animation:fadeUp 0.7s 0.2s ease both}
+.fade-up-4{animation:fadeUp 0.7s 0.3s ease both}
+@media(max-width:768px){
+  .hero-content,.about-grid,.two-col,.contact-grid{grid-template-columns:1fr}
+  .hero-visual{display:none}
+  .expertise-grid,.achieve-grid{grid-template-columns:repeat(2,1fr)}
+  .impact-grid,.rec-grid{grid-template-columns:1fr}
+  .metrics-inner{grid-template-columns:repeat(3,1fr)}
+  nav{padding:0 1rem}
+  .nav-links{display:none}
+  section{padding:3.5rem 1rem}
+  .hero-name{font-size:2.2rem}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="nav-name">Husnara <span>Khan</span></span>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#expertise">Expertise</a>
+    <a href="#experience">Experience</a>
+    <a href="#achievements">Impact</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div>
+      <div class="hero-badge fade-up"><span class="badge-dot"></span>Executive Portfolio — Silicon Design Engineering</div>
+      <h1 class="hero-name fade-up-2">Husnara Khan</h1>
+      <p class="hero-title fade-up-3">VP Silicon Design Engineering &nbsp;|&nbsp; SoC Architecture &nbsp;|&nbsp; AI Transformation &nbsp;|&nbsp; Global Leadership</p>
+      <div class="patent-badge fade-up-3">
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#76B900" stroke-width="1.2"/><path d="M4 6l1.5 1.5L8 4" stroke="#76B900" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        2 US Patents &nbsp;|&nbsp; 5 Invention Disclosures &nbsp;|&nbsp; 8 Publications &nbsp;|&nbsp; Intel Achievement Award
+      </div>
+      <div class="hero-contact fade-up-3">
+        <span class="contact-item"><span class="contact-dot"></span>Arizona, United States</span>
+        <span class="contact-item"><span class="contact-dot"></span>+1 480-235-7795</span>
+        <span class="contact-item"><span class="contact-dot"></span>husnarakhan39@gmail.com</span>
+        <span class="contact-item"><span class="contact-dot"></span>Open to VP Opportunities</span>
+      </div>
+      <div class="hero-btns fade-up-4">
+        <a href="#about" class="btn btn-green">View Executive Profile</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-visual fade-up-2">
+      <div class="avatar-wrap">
+        <img class="avatar" src="data:image/jpeg;base64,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" alt="Husnara Khan"/>
+        <div class="avatar-ring"></div>
+        <div class="avail-dot"></div>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><div class="hero-stat-num">25+</div><div class="hero-stat-label">Years Experience</div></div>
+        <div class="hero-stat"><div class="hero-stat-num">2,500+</div><div class="hero-stat-label">Engineers Led</div></div>
+        <div class="hero-stat"><div class="hero-stat-num">80%</div><div class="hero-stat-label">SoC Issues Reduced</div></div>
+        <div class="hero-stat"><div class="hero-stat-num">150+</div><div class="hero-stat-label">Methodology Wins</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="metrics-strip">
+  <div class="metrics-inner">
+    <div class="metric"><div class="metric-num">25+</div><div class="metric-label">Years Silicon Engineering</div></div>
+    <div class="metric"><div class="metric-num">2,500+</div><div class="metric-label">Engineers Led Globally</div></div>
+    <div class="metric"><div class="metric-num">80%</div><div class="metric-label">SoC Issues Reduced</div></div>
+    <div class="metric"><div class="metric-num">50%</div><div class="metric-label">Debug Cycles Reduced</div></div>
+    <div class="metric"><div class="metric-num">150+</div><div class="metric-label">Methodology Improvements</div></div>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div>
+        <p class="section-tag">About Me</p>
+        <h2 class="section-title">Silicon Engineering Leader. Transformation Architect. Global Operator.</h2>
+        <div class="divider"></div>
+        <p class="summary-text">I am a global semiconductor executive with over 25 years of experience leading large-scale silicon engineering organizations across SoC architecture, RTL design, verification, design methodologies, pre-silicon systems, DFX, quality engineering, post-silicon debug, and AI-enabled engineering transformation.</p>
+        <br/>
+        <p class="summary-text">Throughout my career at AMD and Intel, I have built and scaled high-performing global organizations while delivering complex x86, ARM, Data Center, Graphics, Networking, Client, IoT, and HPC products from architecture through tapeout and production. I am recognized for driving enterprise-wide engineering transformations that improve silicon quality, accelerate development cycles, and reduce defect escape rates.</p>
+        <br/>
+        <p class="summary-text">I lead from a place of deep technical credibility combined with the strategic vision required to align large engineering organizations with product roadmaps and business objectives. Building diverse, high-performing teams and fostering cultures of technical excellence is something I care about deeply.</p>
+      </div>
+      <div>
+        <p class="section-tag" style="margin-bottom:1.2rem">Why I Stand Out</p>
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;align-items:flex-start;gap:12px;padding:12px 16px;background:var(--warm-white);border-radius:8px;border-left:3px solid var(--green)"><span style="color:var(--green);font-weight:700;font-size:14px;flex-shrink:0">+</span><span style="font-size:13px;color:var(--charcoal);font-weight:500">Led engineering organizations impacting 2,500+ global engineers across multiple sites</span></div>
+          <div style="display:flex;align-items:flex-start;gap:12px;padding:12px 16px;background:var(--warm-white);border-radius:8px;border-left:3px solid var(--green)"><span style="color:var(--green);font-weight:700;font-size:14px;flex-shrink:0">+</span><span style="font-size:13px;color:var(--charcoal);font-weight:500">Reduced SoC integration issues by 80% through enterprise-scale process improvements</span></div>
+          <div style="display:flex;align-items:flex-start;gap:12px;padding:12px 16px;background:var(--warm-white);border-radius:8px;border-left:3px solid var(--green)"><span style="color:var(--green);font-weight:700;font-size:14px;flex-shrink:0">+</span><span style="font-size:13px;color:var(--charcoal);font-weight:500">Delivered AI-enabled engineering workflows reducing failure-debug cycles by 50%</span></div>
+          <div style="display:flex;align-items:flex-start;gap:12px;padding:12px 16px;background:var(--warm-white);border-radius:8px;border-left:3px solid var(--green)"><span style="color:var(--green);font-weight:700;font-size:14px;flex-shrink:0">+</span><span style="font-size:13px;color:var(--charcoal);font-weight:500">2 US Patents, 5 Invention Disclosures, 8 Technical Publications</span></div>
+          <div style="display:flex;align-items:flex-start;gap:12px;padding:12px 16px;background:var(--warm-white);border-radius:8px;border-left:3px solid var(--green)"><span style="color:var(--green);font-weight:700;font-size:14px;flex-shrink:0">+</span><span style="font-size:13px;color:var(--charcoal);font-weight:500">Intel Achievement Award for world's first Gigabit Triple Play Cable Gateway SoC</span></div>
+          <div style="display:flex;align-items:flex-start;gap:12px;padding:12px 16px;background:var(--warm-white);border-radius:8px;border-left:3px solid var(--green)"><span style="color:var(--green);font-weight:700;font-size:14px;flex-shrink:0">+</span><span style="font-size:13px;color:var(--charcoal);font-weight:500">MSc and BSc Electrical Engineering from Arizona State and Birla Institute of Technology</span></div>
+          <div style="display:flex;align-items:flex-start;gap:12px;padding:12px 16px;background:var(--warm-white);border-radius:8px;border-left:3px solid var(--green)"><span style="color:var(--green);font-weight:700;font-size:14px;flex-shrink:0">+</span><span style="font-size:13px;color:var(--charcoal);font-weight:500">Executive sponsor for Women in Engineering and global diversity leadership programs</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="expertise" id="expertise">
+  <div class="section-inner">
+    <p class="section-tag">Core Expertise</p>
+    <h2 class="section-title">Technical and Leadership Strengths</h2>
+    <div class="divider"></div>
+    <div class="expertise-grid">
+      <div class="exp-card"><div class="exp-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="12" height="12" rx="2" stroke="#76B900" stroke-width="1.3"/><path d="M5 8h6M8 5v6" stroke="#76B900" stroke-width="1.2" stroke-linecap="round"/></svg></div><div class="exp-title">Silicon Engineering Leadership</div></div>
+      <div class="exp-card"><div class="exp-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="5.5" stroke="#76B900" stroke-width="1.3"/><path d="M5 8l2 2 4-4" stroke="#76B900" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="exp-title">SoC Architecture and Development</div></div>
+      <div class="exp-card"><div class="exp-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 12l3-4 3 2 4-5" stroke="#76B900" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="exp-title">RTL Design and Verification</div></div>
+      <div class="exp-card"><div class="exp-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2v4M4 4l2.8 2.8M12 4l-2.8 2.8M2 9h4M10 9h4" stroke="#76B900" stroke-width="1.3" stroke-linecap="round"/></svg></div><div class="exp-title">AI and ML Engineering Acceleration</div></div>
+      <div class="exp-card"><div class="exp-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="5" cy="8" r="2.5" stroke="#76B900" stroke-width="1.3"/><circle cx="11" cy="8" r="2.5" stroke="#76B900" stroke-width="1.3"/><path d="M7.5 8h1" stroke="#76B900" stroke-width="1.3" stroke-linecap="round"/></svg></div><div class="exp-title">Global Team Scaling</div></div>
+      <div class="exp-card"><div class="exp-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13V6l5-4 5 4v7" stroke="#76B900" stroke-width="1.3" stroke-linejoin="round"/><rect x="6" y="9" width="4" height="4" rx="0.5" stroke="#76B900" stroke-width="1.1"/></svg></div><div class="exp-title">Engineering Transformation</div></div>
+      <div class="exp-card"><div class="exp-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="4" width="12" height="8" rx="1.5" stroke="#76B900" stroke-width="1.3"/></svg></div><div class="exp-title">DFX and Test Architecture</div></div>
+      <div class="exp-card"><div class="exp-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8h2l2-5 3 10 2-5 1 0" stroke="#76B900" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="exp-title">Pre and Post Silicon Systems</div></div>
+      <div class="exp-card"><div class="exp-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><ellipse cx="8" cy="6" rx="5" ry="3" stroke="#76B900" stroke-width="1.3"/><path d="M3 6v4c0 1.7 2.2 3 5 3s5-1.3 5-3V6" stroke="#76B900" stroke-width="1.3"/></svg></div><div class="exp-title">Data Center Technologies</div></div>
+      <div class="exp-card"><div class="exp-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><polyline points="2,12 6,7 9,9 14,3" stroke="#76B900" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="exp-title">Tapeout Execution</div></div>
+      <div class="exp-card"><div class="exp-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="12" height="12" rx="2" stroke="#76B900" stroke-width="1.3"/><path d="M5 5h6M5 8h4M5 11h3" stroke="#76B900" stroke-width="1.2" stroke-linecap="round"/></svg></div><div class="exp-title">Design Methodologies</div></div>
+      <div class="exp-card"><div class="exp-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="5.5" stroke="#76B900" stroke-width="1.3"/><path d="M8 5v3l2 1.5" stroke="#76B900" stroke-width="1.3" stroke-linecap="round"/></svg></div><div class="exp-title">Technology Strategy</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="timeline-section" id="experience">
+  <div class="section-inner">
+    <p class="section-tag">Career Journey</p>
+    <h2 class="section-title light">Professional Experience</h2>
+    <div class="divider"></div>
+    <div class="two-col">
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">January 2024 - Present</div>
+          <div class="timeline-role">Senior Director of Engineering, System IP Group</div>
+          <div class="timeline-co">Advanced Micro Devices (AMD) | Austin, Texas</div>
+          <ul class="timeline-bullets">
+            <li>Leading a global organization of 130+ engineers across DFX architecture, quality engineering, Data Center silicon health, AI acceleration, and engineering productivity</li>
+            <li>Defining enterprise-wide DFX architecture and methodology frameworks supporting all AMD product lines</li>
+            <li>Deployed AI-enabled engineering workflows across an 800+ engineer organization, reducing failure-debug cycles by 50%</li>
+            <li>Improved IP quality and design convergence, reducing downstream SoC issues by 50%</li>
+          </ul>
+          <span class="achieve-tag">50% reduction in failure-debug cycles</span>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2022 - 2023</div>
+          <div class="timeline-role">Senior Director, High Performance Compute Engineering</div>
+          <div class="timeline-co">Intel Corporation</div>
+          <ul class="timeline-bullets">
+            <li>Led next-generation Graphics Chiplet engineering programs supporting HPC and Client platforms</li>
+            <li>Directed architecture closure, design execution, methodology deployment, and tape-in readiness</li>
+            <li>Managed cross-functional collaboration across architecture, IP, emulation, FPGA, and product organizations</li>
+          </ul>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2019 - 2022</div>
+          <div class="timeline-role">Senior Director, Silicon Innovation and Technology Enabling</div>
+          <div class="timeline-co">Intel Corporation</div>
+          <ul class="timeline-bullets">
+            <li>Led global technology and methodology transformation for a 2,500+ engineer silicon development organization</li>
+            <li>Delivered 150+ methodology improvements across IP and SoC environments</li>
+            <li>Accelerated AI and machine learning adoption across validation and engineering analytics</li>
+          </ul>
+          <span class="achieve-tag">150+ methodology improvements delivered</span>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2017 - 2019</div>
+          <div class="timeline-role">Senior Director and Director, Methodology and IP Integration</div>
+          <div class="timeline-co">Intel Corporation</div>
+          <ul class="timeline-bullets">
+            <li>Conceived, funded, built, and scaled Intel's Central IP Integration Center of Excellence</li>
+            <li>Reduced SoC integration turnaround time to under one week while improving quality</li>
+            <li>Reduced IP-related SoC issues by 80% through subsystem-based integration methodologies</li>
+          </ul>
+          <span class="achieve-tag">80% reduction in SoC integration issues</span>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2015 - 2017</div>
+          <div class="timeline-role">Director, SoC Verification</div>
+          <div class="timeline-co">Intel Corporation</div>
+          <ul class="timeline-bullets">
+            <li>Led 60+ engineers across the US, Malaysia, and India supporting complex SoC programs</li>
+            <li>Built and ramped a 100+ engineer organization supporting critical product milestones</li>
+          </ul>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2010 - 2015</div>
+          <div class="timeline-role">Engineering Manager, Digital Home Group</div>
+          <div class="timeline-co">Intel Corporation</div>
+          <ul class="timeline-bullets">
+            <li>Delivered world's first Gigabit Triple Play Cable Gateway SoC - Intel Achievement Award recipient</li>
+            <li>Led pre-silicon validation strategy with zero critical silicon bugs</li>
+            <li>Pioneered manufacturing shift-left methodologies resulting in industry-leading DFT readiness</li>
+          </ul>
+          <span class="achieve-tag">Intel Achievement Award Winner</span>
+        </div>
+      </div>
+      <div>
+        <div class="side-card">
+          <p class="side-title">Technical Depth</p>
+          <div class="bar-row"><div class="bar-label-row">SoC Architecture and RTL Design</div><div class="bar-track"><div class="bar-fill" style="width:98%"></div></div></div>
+          <div class="bar-row"><div class="bar-label-row">Functional Verification (UVM)</div><div class="bar-track"><div class="bar-fill" style="width:96%"></div></div></div>
+          <div class="bar-row"><div class="bar-label-row">AI and ML Engineering</div><div class="bar-track"><div class="bar-fill" style="width:95%"></div></div></div>
+          <div class="bar-row"><div class="bar-label-row">DFX and Test Architecture</div><div class="bar-track"><div class="bar-fill" style="width:97%"></div></div></div>
+          <div class="bar-row"><div class="bar-label-row">Global Team Leadership</div><div class="bar-track"><div class="bar-fill" style="width:98%"></div></div></div>
+          <div class="bar-row"><div class="bar-label-row">Engineering Transformation</div><div class="bar-track"><div class="bar-fill" style="width:96%"></div></div></div>
+        </div>
+        <div class="side-card">
+          <p class="side-title">Technical Skills</p>
+          <div class="skill-grid">
+            <span class="skill-tag">SystemVerilog</span><span class="skill-tag">UVM</span><span class="skill-tag">RTL Design</span><span class="skill-tag">SoC Architecture</span><span class="skill-tag">DFX</span><span class="skill-tag">FPGA</span><span class="skill-tag">AI/ML</span><span class="skill-tag">Data Center</span><span class="skill-tag">x86/ARM</span><span class="skill-tag">Post-Silicon Debug</span><span class="skill-tag">Formal Verification</span><span class="skill-tag">HPC</span>
+          </div>
+        </div>
+        <div class="side-card">
+          <p class="side-title">Education</p>
+          <div style="margin-bottom:10px;"><div style="font-size:13px;font-weight:600;color:#fff;">MSc Electrical Engineering</div><div style="font-size:12px;color:rgba(255,255,255,0.4);">Arizona State University</div></div>
+          <div><div style="font-size:13px;font-weight:600;color:#fff;">BSc Electrical Engineering</div><div style="font-size:12px;color:rgba(255,255,255,0.4);">Birla Institute of Technology, India</div></div>
+        </div>
+        <div class="side-card">
+          <p class="side-title">Recognition</p>
+          <div style="display:flex;flex-direction:column;gap:6px;">
+            <div style="font-size:12px;color:rgba(255,255,255,0.6);">Intel Achievement Award Winner</div>
+            <div style="font-size:12px;color:rgba(255,255,255,0.6);">Intel High Velocity Development Award</div>
+            <div style="font-size:12px;color:rgba(255,255,255,0.6);">Intel Global Diversity and Inclusion Award</div>
+            <div style="font-size:12px;color:rgba(255,255,255,0.6);">2 US Patents and 5 Invention Disclosures</div>
+            <div style="font-size:12px;color:rgba(255,255,255,0.6);">8 Technical Publications</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="achievements" id="achievements">
+  <div class="section-inner">
+    <p class="section-tag">Measurable Impact</p>
+    <h2 class="section-title">Career Achievements</h2>
+    <div class="divider"></div>
+    <div class="achieve-grid">
+      <div class="achieve-card"><div class="achieve-num">2,500+</div><div class="achieve-label">Engineers led through transformation at Intel and AMD</div></div>
+      <div class="achieve-card"><div class="achieve-num">80%</div><div class="achieve-label">Reduction in SoC integration issues through IP subsystem methodologies</div></div>
+      <div class="achieve-card"><div class="achieve-num">50%</div><div class="achieve-label">Reduction in failure-debug cycles via AI-enabled workflows</div></div>
+      <div class="achieve-card"><div class="achieve-num">150+</div><div class="achieve-label">Methodology improvements driving quality and engineering velocity</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="impact">
+  <div class="section-inner">
+    <p class="section-tag">Strategic Contributions</p>
+    <h2 class="section-title">How I Drive Organizational Performance</h2>
+    <div class="divider"></div>
+    <div class="impact-grid">
+      <div class="impact-card"><div class="impact-title">AI-Enabled Engineering Transformation</div><p class="impact-text">I deployed AI-native engineering workflows across an 800+ engineer organization at AMD, reducing failure-debug cycles by 50% and improving milestone delivery, productivity, and analytics across design, verification, and post-silicon debug.</p></div>
+      <div class="impact-card"><div class="impact-title">SoC Integration Excellence</div><p class="impact-text">I conceived and built Intel's Central IP Integration Center of Excellence, reducing SoC integration turnaround to under one week and reducing IP-related SoC issues by 80% through subsystem-based methodologies across multiple product lines.</p></div>
+      <div class="impact-card"><div class="impact-title">Global Organization Scaling</div><p class="impact-text">I have built and scaled engineering organizations from small teams to 2,500+ engineer global programs, hiring for silicon design, verification, and architecture expertise while introducing agile workflows and reproducible engineering practices.</p></div>
+      <div class="impact-card"><div class="impact-title">Enterprise Methodology Leadership</div><p class="impact-text">I delivered over 150 methodology improvements across IP and SoC environments at Intel, driving measurable gains in quality, productivity, automation, and engineering velocity across Client, Network, IoT, and HPC product families.</p></div>
+      <div class="impact-card"><div class="impact-title">Silicon Quality and Debug Innovation</div><p class="impact-text">I established advanced Data Center debug architecture and defect detection capabilities at AMD, reducing silicon debug turnaround times substantially through architectural improvements and scalable methodologies.</p></div>
+      <div class="impact-card"><div class="impact-title">Diversity and Leadership Development</div><p class="impact-text">I serve as Executive Sponsor for Women in Engineering programs and led Intel's Global Women Engineers Affinity Group, championing inclusive engineering cultures at the highest executive levels.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="recognition">
+  <div class="section-inner">
+    <p class="section-tag">Awards and Recognition</p>
+    <h2 class="section-title light">Patents, Publications and Awards</h2>
+    <div class="divider"></div>
+    <div class="rec-grid">
+      <div class="rec-card"><div class="rec-title">2 US Patents</div><div class="rec-sub">Registered innovations in silicon design and engineering methodologies</div></div>
+      <div class="rec-card"><div class="rec-title">5 Invention Disclosures</div><div class="rec-sub">Active contributions to semiconductor R&D innovation pipeline</div></div>
+      <div class="rec-card"><div class="rec-title">8 Technical Publications</div><div class="rec-sub">Peer-reviewed contributions to silicon design and engineering research</div></div>
+      <div class="rec-card"><div class="rec-title">Intel Achievement Award</div><div class="rec-sub">World's first Gigabit Triple Play Cable Gateway SoC delivery</div></div>
+      <div class="rec-card"><div class="rec-title">Intel High Velocity Award</div><div class="rec-sub">Recognition for transformational engineering velocity improvements</div></div>
+      <div class="rec-card"><div class="rec-title">Intel Diversity and Inclusion Award</div><div class="rec-sub">Global recognition for leadership in diversity, equity, and inclusion</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div>
+        <p class="section-tag">Get In Touch</p>
+        <h2 class="section-title light">Open to VP Silicon Engineering Opportunities</h2>
+        <div class="divider"></div>
+        <p style="font-size:14px;color:rgba(255,255,255,0.5);margin-bottom:2rem;line-height:1.8">I welcome conversations with organizations working at the frontier of silicon design, AI-accelerated engineering, and high-performance computing. If you are looking for a transformational VP-level leader with a proven track record across AMD and Intel, I would love to connect.</p>
+        <div class="contact-info">
+          <div class="ci"><div class="ci-icon">@</div><div><div class="ci-label">Email</div><div class="ci-val"><a href="mailto:husnarakhan39@gmail.com">husnarakhan39@gmail.com</a></div></div></div>
+          <div class="ci"><div class="ci-icon">T</div><div><div class="ci-label">Phone</div><div class="ci-val">+1 480-235-7795</div></div></div>
+          <div class="ci"><div class="ci-icon">P</div><div><div class="ci-label">Location</div><div class="ci-val">Arizona, United States</div></div></div>
+        </div>
+      </div>
+      <div class="contact-cta">
+        <h3 class="contact-cta-title">Ready to Lead at NVIDIA</h3>
+        <p class="contact-cta-text">25+ years of silicon engineering leadership. 2,500+ engineers led globally. 80% SoC integration improvement. AI-enabled transformation pioneer. Ready to bring this track record to NVIDIA's VP Silicon Design Engineering role.</p>
+        <a href="mailto:husnarakhan39@gmail.com" class="btn btn-green" style="display:block;text-align:center;margin-bottom:12px">Send Executive Inquiry</a>
+        <a href="#experience" class="btn btn-outline" style="display:block;text-align:center">View Full Experience</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>2026 <span>Husnara Khan</span> &nbsp;|&nbsp; VP Silicon Design Engineering &nbsp;|&nbsp; AMD and Intel Veteran &nbsp;|&nbsp; Arizona, United States</p>
+</footer>
+
+</body>
+</html>
